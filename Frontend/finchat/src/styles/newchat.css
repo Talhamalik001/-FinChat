@@ -1,0 +1,60 @@
+.newchat-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+}
+
+.newchat-card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.newchat-card h2 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.newchat-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.newchat-card input:focus {
+  border-color: #25D366;
+}
+
+.start-btn {
+  width: 100%;
+  padding: 12px;
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.start-btn:hover {
+  background: #20b858;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #128C7E;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
