@@ -1,25 +1,3 @@
-// import React from "react";
-
-// export default function MessageItem({ sender, text }) {
-//   return (
-//     <div className={`message-bubble ${sender === "me" ? "message-sent" : "message-received"}`}>
-//       {text}
-//     </div>
-//   );
-// }
-
-
-
-// import React from "react";
-
-// export default function MessageItem({ sender, text }) {
-//   return (
-//     <div className={`message-bubble ${sender === "me" ? "message-sent" : "message-received"}`}>
-//       {text}
-//     </div>
-//   );
-// }
-
 import React from "react";
 
 export default function MessageItem({ sender, text }) {

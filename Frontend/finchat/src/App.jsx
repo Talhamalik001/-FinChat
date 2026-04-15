@@ -1,20 +1,3 @@
-// import React from "react";
-// import Login from "./pages/login";
-// import SignUp from "./pages/SignUp";
-// import OTPVerification from "./pages/OTP";
-// import ChatPage from "./pages/ChatPage";
-
-// function App() {
-//   // return <ChatPage />;
-//   // return <Login />;
-//   // return <SignUp />;
-//   return <OTPVerification />;
-  
-// }
-
-// export default App;
-
-
 import React from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
